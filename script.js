@@ -1,8 +1,6 @@
 (() => {
   const sections = Array.from(document.querySelectorAll("main section[id]"));
   const navLinks = Array.from(document.querySelectorAll(".nav-link[data-section]"));
-  const filterButtons = Array.from(document.querySelectorAll(".filter-btn[data-filter]"));
-  const projectCards = Array.from(document.querySelectorAll(".project-card[data-category]"));
   const copyBtn = document.getElementById("copy-email");
   const yearEl = document.getElementById("year");
 
@@ -58,21 +56,6 @@
   window.addEventListener("scroll", updateActiveOnScroll, { passive: true });
   window.addEventListener("resize", updateActiveOnScroll, { passive: true });
   updateActiveOnScroll();
-
-  // Project category filtering
-  for (const btn of filterButtons) {
-    btn.addEventListener("click", () => {
-      const filter = btn.dataset.filter;
-      for (const b of filterButtons) {
-        b.classList.toggle("is-active", b === btn);
-      }
-      for (const card of projectCards) {
-        const categories = (card.dataset.category || "").split(/\s+/);
-        const show = filter === "all" || categories.includes(filter);
-        card.hidden = !show;
-      }
-    });
-  }
 
   // Copy email button
   if (copyBtn) {

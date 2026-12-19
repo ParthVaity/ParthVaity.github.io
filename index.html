@@ -84,174 +84,340 @@
     <!-- PROJECTS -->
     <section id="projects" class="section">
       <div class="container">
-        <div class="section-heading section-heading-row">
-          <div class="heading-left">
-            <span class="section-index">NO.01</span>
-            <h2>Projects</h2>
-          </div>
-
-          <div class="filter-bar" role="group" aria-label="Filter projects by category">
-            <button class="filter-btn is-active" type="button" data-filter="all">All</button>
-            <button class="filter-btn" type="button" data-filter="systems">Systems</button>
-            <button class="filter-btn" type="button" data-filter="quant">Quant</button>
-            <button class="filter-btn" type="button" data-filter="algorithms">Algorithms</button>
-          </div>
+        <div class="section-heading">
+          <span class="section-index">NO.01</span>
+          <h2>Projects</h2>
         </div>
 
-        <div class="project-grid">
-          <article class="project-card" data-category="quant systems">
-            <div class="card-top">
-              <span class="card-kicker">#001 &middot; Quant / Systems</span>
-              <a class="card-link" href="https://github.com/ParthVaity/LOB" target="_blank" rel="noopener noreferrer" aria-label="View Limit Order Book on GitHub">GitHub &nearr;</a>
+        <p class="section-intro">
+          Two flagship systems builds, plus an expandable archive of course, reading, and personal projects.
+        </p>
+
+        <!-- Two Major / Featured Projects -->
+        <div class="featured-grid">
+          <article class="featured-card">
+            <div class="featured-bar">
+              <span>#001 &middot; MAJOR &middot; SELF PROJECT</span>
+              <a class="bar-link" href="https://github.com/ParthVaity/LOB" target="_blank" rel="noopener noreferrer" aria-label="View Limit Order Book on GitHub">GitHub &nearr;</a>
             </div>
-            <h3>Limit Order Book &amp; Microstructure Engine</h3>
-            <p>
-              C++20 and CMake limit order book project structured around low-latency matching,
-              microstructure research, and execution modeling.
-            </p>
-            <div class="tag-row">
-              <span class="tag">C++20</span>
-              <span class="tag">CMake</span>
-              <span class="tag">Market Microstructure</span>
+            <div class="featured-body">
+              <div class="featured-title-row">
+                <h3>Ultra-Low-Latency C++20 LOB &amp; Execution Engine</h3>
+                <span class="featured-date">May &ndash; Jun 2026</span>
+              </div>
+
+              <div class="metrics-row" aria-label="Key benchmarks">
+                <div class="metric">
+                  <strong>~150 ns</strong>
+                  <span>p99 latency</span>
+                </div>
+                <div class="metric">
+                  <strong>~10M/s</strong>
+                  <span>throughput</span>
+                </div>
+                <div class="metric">
+                  <strong>~10&times;</strong>
+                  <span>vs std::map</span>
+                </div>
+              </div>
+
+              <ul class="card-bullets">
+                <li>Zero-allocation C++20 L3 matching engine with custom slab pools, intrusive FIFO queues, and flat order/price structures.</li>
+                <li>Zero-copy <code>mmap</code> tick replayer and cache-padded lock-free SPSC queue (<code>std::atomic</code>), verified via GoogleTest invariants and 10M+ differentially fuzzed LOBSTER/synthetic events.</li>
+                <li>Profiled p50/p99/p99.99 latency and L1/LLC cache misses using Google Benchmark, Linux <code>perf stat</code>, and ASan/UBSan.</li>
+                <li>Deterministic microstructure analytics (micro-price, OBI, TFI) and queue-aware simulator evaluating TWAP and Almgren&ndash;Chriss execution.</li>
+              </ul>
+
+              <div class="tag-row">
+                <span class="tag">C++20</span>
+                <span class="tag">Lock-Free SPSC</span>
+                <span class="tag">mmap</span>
+                <span class="tag">perf</span>
+                <span class="tag">GoogleTest</span>
+                <span class="tag">Microstructure</span>
+              </div>
             </div>
           </article>
 
-          <article class="project-card" data-category="systems">
-            <div class="card-top">
-              <span class="card-kicker">#002 &middot; Systems / Net</span>
-              <a class="card-link" href="https://github.com/ParthVaity/CS378_Socket_Programming" target="_blank" rel="noopener noreferrer" aria-label="View CS378 Socket Programming on GitHub">GitHub &nearr;</a>
+          <article class="featured-card">
+            <div class="featured-bar">
+              <span>#002 &middot; MAJOR &middot; CUDA / C++</span>
+              <span class="bar-badge">RTX 4050 (sm_89)</span>
             </div>
-            <h3>Link-State Routing over Sockets</h3>
-            <p>
-              Socket programming implementation of virtual nodes and an oracle node for
-              link-state routing using event-driven I/O.
-            </p>
-            <div class="tag-row">
-              <span class="tag">Python</span>
-              <span class="tag">Sockets</span>
-              <span class="tag">Networking</span>
-            </div>
-          </article>
+            <div class="featured-body">
+              <div class="featured-title-row">
+                <h3>GPU-Accelerated Ray Tracer with Flat BVH</h3>
+                <span class="featured-date">CPU (2025) &rarr; CUDA</span>
+              </div>
 
-          <article class="project-card" data-category="algorithms">
-            <div class="card-top">
-              <span class="card-kicker">#003 &middot; Algo / Logic</span>
-              <a class="card-link" href="https://github.com/ParthVaity/Sudoku-Sokoban-Sat-solver" target="_blank" rel="noopener noreferrer" aria-label="View Sudoku and Sokoban SAT Solver on GitHub">GitHub &nearr;</a>
-            </div>
-            <h3>Sudoku &amp; Sokoban SAT Solver</h3>
-            <p>
-              Logic for Computer Science course project encoding and solving Sudoku and Sokoban
-              puzzles using SAT solvers.
-            </p>
-            <div class="tag-row">
-              <span class="tag">SAT</span>
-              <span class="tag">Logic</span>
-              <span class="tag">Constraint Encoding</span>
-            </div>
-          </article>
+              <div class="metrics-row" aria-label="Key benchmarks">
+                <div class="metric">
+                  <strong>998.5&times;</strong>
+                  <span>kernel vs CPU</span>
+                </div>
+                <div class="metric">
+                  <strong>136.6&times;</strong>
+                  <span>wall vs CPU</span>
+                </div>
+                <div class="metric">
+                  <strong>4.07 s</strong>
+                  <span>2500&times;1406</span>
+                </div>
+              </div>
 
-          <article class="project-card" data-category="algorithms">
-            <div class="card-top">
-              <span class="card-kicker">#004 &middot; Algorithms</span>
-              <a class="card-link" href="https://github.com/ParthVaity/String-Algorithms" target="_blank" rel="noopener noreferrer" aria-label="View String Algorithms on GitHub">GitHub &nearr;</a>
-            </div>
-            <h3>String Algorithms Toolkit</h3>
-            <p>
-              Implementations covering KMP pattern matching, tries, autocomplete, tree encoding,
-              and string compression utilities.
-            </p>
-            <div class="tag-row">
-              <span class="tag">KMP</span>
-              <span class="tag">Trie</span>
-              <span class="tag">Compression</span>
-            </div>
-          </article>
+              <ul class="card-bullets">
+                <li>Ported the single-threaded C++ CPU ray tracer (originally Seasons of Code, WnCC IIT Bombay) to CUDA C++ targeting NVIDIA RTX 4050 (<code>sm_89</code>) with pure FP32 math and <code>--use_fast_math</code>.</li>
+                <li>Replaced <code>shared_ptr</code>, virtual dispatch, and recursion with flat POD structs (<code>Sphere</code>, <code>Material</code> enum switch), iterative bounces, per-thread PCG32 RNG, and binary P6 PPM output.</li>
+                <li>Added a CPU-built flat BVH with iterative GPU slab traversal (<code>int stack[64]</code>, zero register spills) — <strong>8.0&ndash;8.6&times;</strong> faster kernel than GPU linear scan across 485 spheres (100 spp, depth 50).</li>
+                <li>Benchmarked at <code>400&times;225</code> (<code>75.5 s</code> CPU &rarr; <code>0.553 s</code> wall / <code>75.6 ms</code> kernel) and <code>2500&times;1406</code> (<code>2.62 s</code> kernel).</li>
+              </ul>
 
-          <article class="project-card" data-category="systems">
-            <div class="card-top">
-              <span class="card-kicker">#005 &middot; Systems / Tool</span>
-              <a class="card-link" href="https://github.com/ParthVaity/Log-File-Parser" target="_blank" rel="noopener noreferrer" aria-label="View Log File Parser on GitHub">GitHub &nearr;</a>
-            </div>
-            <h3>Log File Parser &amp; Visualizer</h3>
-            <p>
-              Python and shell utility for parsing Apache-style logs, classifying event codes
-              and severity levels, and plotting timelines via a web interface.
-            </p>
-            <div class="tag-row">
-              <span class="tag">Python</span>
-              <span class="tag">Shell</span>
-              <span class="tag">Data Visualization</span>
-            </div>
-          </article>
-
-          <article class="project-card" data-category="algorithms">
-            <div class="card-top">
-              <span class="card-kicker">#006 &middot; Theory</span>
-              <a class="card-link" href="https://github.com/ParthVaity/ECC_project" target="_blank" rel="noopener noreferrer" aria-label="View Error-Correcting Codes Project on GitHub">GitHub &nearr;</a>
-            </div>
-            <h3>List Decoding &amp; Traitor Tracing</h3>
-            <p>
-              Error-correcting codes study and presentation exploring applications of list
-              decoding to tracing traitors.
-            </p>
-            <div class="tag-row">
-              <span class="tag">ECC</span>
-              <span class="tag">List Decoding</span>
-              <span class="tag">Theory</span>
-            </div>
-          </article>
-
-          <article class="project-card" data-category="systems">
-            <div class="card-top">
-              <span class="card-kicker">#007 &middot; Graphics</span>
-              <span class="card-badge">Local / Add Link</span>
-            </div>
-            <h3>CPU &amp; GPU Ray Tracer</h3>
-            <p>
-              Progressive ray tracer written in C++ covering camera rays, scene geometry,
-              materials, and exploration of GPU/OpenSYCL acceleration.
-            </p>
-            <div class="tag-row">
-              <span class="tag">C++</span>
-              <span class="tag">Ray Tracing</span>
-              <span class="tag">OpenSYCL</span>
-            </div>
-          </article>
-
-          <article class="project-card" data-category="quant">
-            <div class="card-top">
-              <span class="card-kicker">#008 &middot; Quant</span>
-              <span class="card-badge">Local / Add Link</span>
-            </div>
-            <h3>Predictive Modeling &amp; Portfolio Optimization</h3>
-            <p>
-              Multi-stage quantitative project focused on return forecasting and portfolio
-              construction workflows.
-            </p>
-            <div class="tag-row">
-              <span class="tag">Quant</span>
-              <span class="tag">Optimization</span>
-              <span class="tag">Forecasting</span>
-            </div>
-          </article>
-
-          <article class="project-card" data-category="quant">
-            <div class="card-top">
-              <span class="card-kicker">#009 &middot; Quant</span>
-              <span class="card-badge">Local / Add Link</span>
-            </div>
-            <h3>Market Regime &amp; Alpha Engine</h3>
-            <p>
-              Research workspace investigating quantitative market regime detection and
-              alpha signal generation.
-            </p>
-            <div class="tag-row">
-              <span class="tag">Quant</span>
-              <span class="tag">Regime Detection</span>
-              <span class="tag">Alpha Research</span>
+              <div class="tag-row">
+                <span class="tag">CUDA C++</span>
+                <span class="tag">BVH</span>
+                <span class="tag">PCG32</span>
+                <span class="tag">FP32</span>
+                <span class="tag">Ada sm_89</span>
+                <span class="tag">Path Tracing</span>
+              </div>
             </div>
           </article>
         </div>
+
+        <!-- Expandable More Projects Archive -->
+        <details class="more-projects" id="more-projects">
+          <summary class="more-projects-summary">
+            <span class="summary-left">
+              <span class="summary-cursor" aria-hidden="true">&#9656;</span>
+              <span class="summary-title">More Projects</span>
+              <span class="summary-count">11 entries &middot; Course, Reading &amp; Personal</span>
+            </span>
+            <span class="summary-hint" aria-hidden="true"></span>
+          </summary>
+
+          <div class="more-projects-content">
+            <!-- Course Projects -->
+            <div class="project-subgroup">
+              <h3 class="subgroup-title">Course Projects</h3>
+              <div class="project-grid">
+                <article class="project-card">
+                  <div class="card-top">
+                    <span class="card-kicker">DSA &middot; Jul&ndash;Nov 2025</span>
+                    <span class="card-badge">Prof. Ashutosh Gupta</span>
+                  </div>
+                  <h4>Graph-Based Routing System Simulation</h4>
+                  <p>
+                    Simulated real-world navigation with single shortest paths, k-nearest neighbors,
+                    and exact/heuristic k-shortest paths under dynamic road closures, traffic, and
+                    approximate routing speed&ndash;accuracy tradeoffs.
+                  </p>
+                  <div class="tag-row">
+                    <span class="tag">Graph Algorithms</span>
+                    <span class="tag">k-Shortest Paths</span>
+                    <span class="tag">Dynamic Graphs</span>
+                  </div>
+                </article>
+
+                <article class="project-card">
+                  <div class="card-top">
+                    <span class="card-kicker">SSL &middot; Jan&ndash;Apr 2025</span>
+                    <a class="card-link" href="https://github.com/ParthVaity/Log-File-Parser" target="_blank" rel="noopener noreferrer">GitHub &nearr;</a>
+                  </div>
+                  <h4>Log File Parser &amp; Visualizer</h4>
+                  <p>
+                    Python Flask web app for analyzing large server logs (Prof. Kameshwari Chebrolu).
+                    Automated Bash log-to-CSV preprocessing, NumPy filtering, Matplotlib plots, and
+                    interactive JS sortable tables and date filters.
+                  </p>
+                  <div class="tag-row">
+                    <span class="tag">Python</span>
+                    <span class="tag">Flask</span>
+                    <span class="tag">Bash</span>
+                    <span class="tag">NumPy</span>
+                  </div>
+                </article>
+
+                <article class="project-card">
+                  <div class="card-top">
+                    <span class="card-kicker">Logic for CS &middot; Aug 2025</span>
+                    <a class="card-link" href="https://github.com/ParthVaity/Sudoku-Sokoban-Sat-solver" target="_blank" rel="noopener noreferrer">GitHub &nearr;</a>
+                  </div>
+                  <h4>Sudoku &amp; Sokoban SAT Solver</h4>
+                  <p>
+                    Encoded Sudoku and Sokoban constraints into propositional logic using Tseitin
+                    transformation (Prof. Krishna S) and built Python solvers backed by the G3 SAT
+                    solver across varied puzzle complexities.
+                  </p>
+                  <div class="tag-row">
+                    <span class="tag">Python</span>
+                    <span class="tag">G3 SAT Solver</span>
+                    <span class="tag">Tseitin</span>
+                  </div>
+                </article>
+
+                <article class="project-card">
+                  <div class="card-top">
+                    <span class="card-kicker">Makerspace &middot; Jan&ndash;Apr 2025</span>
+                    <span class="card-badge">Prof. Joseph John</span>
+                  </div>
+                  <h4>Remote-Controlled Quadcopter</h4>
+                  <p>
+                    3D-modeled a quadcopter and custom joystick in Fusion360, designed a custom PCB,
+                    soldered/wired subsystems, and programmed Arduino Nano + ESP Wi-Fi with IMU for
+                    stable, flight-tested control.
+                  </p>
+                  <div class="tag-row">
+                    <span class="tag">Fusion360</span>
+                    <span class="tag">PCB</span>
+                    <span class="tag">Arduino Nano</span>
+                    <span class="tag">ESP Wi-Fi</span>
+                  </div>
+                </article>
+
+                <article class="project-card">
+                  <div class="card-top">
+                    <span class="card-kicker">CS378 &middot; Networking</span>
+                    <a class="card-link" href="https://github.com/ParthVaity/CS378_Socket_Programming" target="_blank" rel="noopener noreferrer">GitHub &nearr;</a>
+                  </div>
+                  <h4>Link-State Routing over Sockets</h4>
+                  <p>
+                    Socket programming lab implementing virtual nodes and an oracle node for
+                    link-state routing using event-driven I/O in Python.
+                  </p>
+                  <div class="tag-row">
+                    <span class="tag">Python</span>
+                    <span class="tag">Sockets</span>
+                    <span class="tag">Routing</span>
+                  </div>
+                </article>
+              </div>
+            </div>
+
+            <!-- Reading Projects -->
+            <div class="project-subgroup">
+              <h3 class="subgroup-title">Reading Projects</h3>
+              <div class="project-grid">
+                <article class="project-card">
+                  <div class="card-top">
+                    <span class="card-kicker">Quant Community &middot; May&ndash;Jul 2025</span>
+                    <span class="card-badge">IIT Bombay</span>
+                  </div>
+                  <h4>Summer of Quant</h4>
+                  <p>
+                    Studied probability foundations (Expectations, CLT, Markov Chains), financial
+                    markets, Black-Scholes option pricing, time series analysis, derivatives (options,
+                    swaps), and quantitative risk modeling.
+                  </p>
+                  <div class="tag-row">
+                    <span class="tag">Probability</span>
+                    <span class="tag">Black-Scholes</span>
+                    <span class="tag">Time Series</span>
+                    <span class="tag">Derivatives</span>
+                  </div>
+                </article>
+
+                <article class="project-card">
+                  <div class="card-top">
+                    <span class="card-kicker">Learners' Space &middot; May&ndash;Jul 2025</span>
+                    <span class="card-badge">MnP Club, IITB</span>
+                  </div>
+                  <h4>Game Theory</h4>
+                  <p>
+                    Explored domination, maxmin strategies, stability, mixed-strategy Nash equilibria
+                    (MSNE), Nash's Theorem, social welfare functions, and Arrow's Impossibility
+                    Theorem through classic strategic games.
+                  </p>
+                  <div class="tag-row">
+                    <span class="tag">Game Theory</span>
+                    <span class="tag">MSNE</span>
+                    <span class="tag">Social Choice</span>
+                  </div>
+                </article>
+
+                <article class="project-card">
+                  <div class="card-top">
+                    <span class="card-kicker">ECC &middot; Theory Study</span>
+                    <a class="card-link" href="https://github.com/ParthVaity/ECC_project" target="_blank" rel="noopener noreferrer">GitHub &nearr;</a>
+                  </div>
+                  <h4>List Decoding &amp; Traitor Tracing</h4>
+                  <p>
+                    Error-correcting codes study and presentation examining applications of list
+                    decoding to traitor tracing schemes.
+                  </p>
+                  <div class="tag-row">
+                    <span class="tag">ECC</span>
+                    <span class="tag">List Decoding</span>
+                    <span class="tag">Theory</span>
+                  </div>
+                </article>
+              </div>
+            </div>
+
+            <!-- Personal Projects -->
+            <div class="project-subgroup">
+              <h3 class="subgroup-title">Personal Projects</h3>
+              <div class="project-grid">
+                <article class="project-card">
+                  <div class="card-top">
+                    <span class="card-kicker">Self Project &middot; May&ndash;Jun 2026</span>
+                    <span class="card-badge">Quant</span>
+                  </div>
+                  <h4>Quantitative Market Regime &amp; Alpha Engine</h4>
+                  <p>
+                    ADF and Hurst-exponent regime classifier routing assets between strategies;
+                    Engle-Granger cointegration with OLS hedge ratios and Ornstein-Uhlenbeck
+                    half-life for Z-score pairs trading; MACD/RSI with volume-surge filters and
+                    CAPM beta hedging.
+                  </p>
+                  <div class="tag-row">
+                    <span class="tag">Cointegration</span>
+                    <span class="tag">Hurst</span>
+                    <span class="tag">Pairs Trading</span>
+                    <span class="tag">CAPM</span>
+                  </div>
+                </article>
+
+                <article class="project-card">
+                  <div class="card-top">
+                    <span class="card-kicker">Self Project &middot; Dec 2025&ndash;Jan 2026</span>
+                    <span class="card-badge">Quant</span>
+                  </div>
+                  <h4>Predictive Modeling &amp; Portfolio Optimization</h4>
+                  <p>
+                    End-to-end quantitative pipeline with Ridge and Random Forest walk-forward
+                    forecasting, Markowitz and robust convex optimization in CVXPY, and rolling
+                    backtests with transaction costs and turnover diagnostics.
+                  </p>
+                  <div class="tag-row">
+                    <span class="tag">CVXPY</span>
+                    <span class="tag">Walk-Forward</span>
+                    <span class="tag">Random Forest</span>
+                    <span class="tag">Backtesting</span>
+                  </div>
+                </article>
+
+                <article class="project-card">
+                  <div class="card-top">
+                    <span class="card-kicker">Self Project &middot; Sep 2025</span>
+                    <a class="card-link" href="https://github.com/ParthVaity/String-Algorithms" target="_blank" rel="noopener noreferrer">GitHub &nearr;</a>
+                  </div>
+                  <h4>String Algorithms Toolkit</h4>
+                  <p>
+                    Augmented Red-Black Min-Gap tree (CLRS), Prefix Trie + KMP context-aware
+                    autocomplete, LZ77 sliding-window compression, and DEFLATE combining LZ77 with
+                    Huffman Coding.
+                  </p>
+                  <div class="tag-row">
+                    <span class="tag">Red-Black Tree</span>
+                    <span class="tag">KMP</span>
+                    <span class="tag">Trie</span>
+                    <span class="tag">DEFLATE</span>
+                  </div>
+                </article>
+              </div>
+            </div>
+          </div>
+        </details>
       </div>
     </section>
 

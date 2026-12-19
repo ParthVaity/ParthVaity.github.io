@@ -5,7 +5,7 @@ Single-page scrollable portfolio built with plain HTML, CSS, and JavaScript for 
 ## Features
 
 - Sticky navigation bar with smooth scrolling and active tab highlighting for **Home**, **Projects**, **Experience**, **Interests** (Academic & Non-Academic), and **Contact**.
-- Filterable project showcase populated with projects from GitHub and local workspaces.
+- Featured showcase for the **C++20 Limit Order Book** and **CUDA GPU Ray Tracer (RTX 4050 `sm_89`)**, plus an expandable **More Projects** archive grouped into Course, Reading, and Personal projects.
 - One-click email copy button in the Contact section.
 - Shiny Rayquaza × Pokédex theme (`#09090c` obsidian base, `#f5c542` gold accents, `#f87171` crimson highlights, inline Poké Ball SVG, `Press Start 2P` + `Inter` + `JetBrains Mono`).
 
