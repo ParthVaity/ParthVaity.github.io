@@ -934,6 +934,12 @@ button {
   justify-items: start;
 }
 
+.email-list {
+  display: grid;
+  gap: 0.7rem;
+  width: 100%;
+}
+
 .email-row {
   display: flex;
   flex-wrap: wrap;

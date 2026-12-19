@@ -1,7 +1,7 @@
 (() => {
   const sections = Array.from(document.querySelectorAll("main section[id]"));
   const navLinks = Array.from(document.querySelectorAll(".nav-link[data-section]"));
-  const copyBtn = document.getElementById("copy-email");
+  const copyButtons = Array.from(document.querySelectorAll(".copy-btn[data-email]"));
   const yearEl = document.getElementById("year");
 
   if (yearEl) {
@@ -57,14 +57,14 @@
   window.addEventListener("resize", updateActiveOnScroll, { passive: true });
   updateActiveOnScroll();
 
-  // Copy email button
-  if (copyBtn) {
-    copyBtn.addEventListener("click", async () => {
-      const email = copyBtn.dataset.email || "";
-      const original = copyBtn.textContent;
+  // Copy email buttons
+  for (const btn of copyButtons) {
+    btn.addEventListener("click", async () => {
+      const email = btn.dataset.email || "";
+      const original = btn.textContent;
       try {
         await navigator.clipboard.writeText(email);
-        copyBtn.textContent = "Copied!";
+        btn.textContent = "Copied!";
       } catch {
         // Fallback for restricted clipboard contexts
         const input = document.createElement("input");
@@ -73,10 +73,10 @@
         input.select();
         document.execCommand("copy");
         document.body.removeChild(input);
-        copyBtn.textContent = "Copied!";
+        btn.textContent = "Copied!";
       }
       setTimeout(() => {
-        copyBtn.textContent = original;
+        btn.textContent = original;
       }, 1800);
     });
   }
