@@ -8,7 +8,7 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Press+Start+2P&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="styles.css">
 </head>
@@ -18,7 +18,13 @@
   <header class="site-header" id="top">
     <div class="container header-inner">
       <a class="brand" href="#home" aria-label="Parth Vaity — Home">
-        <span class="brand-mark" aria-hidden="true">&gt;_</span>
+        <svg class="pokeball-icon" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+          <circle cx="12" cy="12" r="10.5" fill="#16161d" stroke="#f6f4ee" stroke-width="1.8"/>
+          <path d="M1.8 12 A10.2 10.2 0 0 1 22.2 12 Z" fill="#f5c542"/>
+          <rect x="1.5" y="10.8" width="21" height="2.4" fill="#09090c"/>
+          <circle cx="12" cy="12" r="3.6" fill="#09090c" stroke="#f6f4ee" stroke-width="1.6"/>
+          <circle cx="12" cy="12" r="1.5" fill="#ef4444"/>
+        </svg>
         <span class="brand-name">Parth Vaity</span>
       </a>
 
@@ -38,7 +44,17 @@
     <!-- HOME -->
     <section id="home" class="section hero">
       <div class="container hero-inner">
-        <p class="eyebrow">Hello, I'm</p>
+        <div class="pokedex-status" aria-hidden="true">
+          <span class="status-lights">
+            <span class="light light-blue"></span>
+            <span class="light light-red"></span>
+            <span class="light light-yellow"></span>
+            <span class="light light-green"></span>
+          </span>
+          <span class="status-code">DEX NO. 001 &middot; ONLINE</span>
+        </div>
+
+        <p class="eyebrow">TRAINER CARD &mdash; HELLO, I'M</p>
         <h1 class="hero-title">Parth Vaity</h1>
         <p class="hero-subtitle">
           <!-- Edit this tagline to match your background and goals -->
@@ -53,34 +69,47 @@
 
         <ul class="hero-meta" aria-label="Quick info">
           <li><span class="meta-label">GitHub</span> <a href="https://github.com/ParthVaity" target="_blank" rel="noopener noreferrer">@ParthVaity</a></li>
-          <li><span class="meta-label">Location</span> India</li>
+          <li><span class="meta-label">Region</span> India</li>
         </ul>
       </div>
+
+      <svg class="hero-watermark" viewBox="0 0 200 200" aria-hidden="true">
+        <circle cx="100" cy="100" r="92" fill="none" stroke="currentColor" stroke-width="6"/>
+        <line x1="8" y1="100" x2="192" y2="100" stroke="currentColor" stroke-width="6"/>
+        <circle cx="100" cy="100" r="28" fill="none" stroke="currentColor" stroke-width="6"/>
+        <circle cx="100" cy="100" r="11" fill="currentColor"/>
+      </svg>
     </section>
 
     <!-- ABOUT ME -->
     <section id="about" class="section">
       <div class="container">
         <div class="section-heading">
-          <span class="section-index">01</span>
+          <span class="section-index">NO.01</span>
           <h2>About Me</h2>
         </div>
 
-        <div class="about-single">
-          <div class="about-copy">
-            <!-- Replace or expand this bio with your education, experience, and story -->
-            <p class="lead">
-              I'm Parth Vaity, a developer and student who enjoys understanding how things work
-              under the hood and building software from scratch.
-            </p>
-            <p>
-              I like working on problems that reward precision, clean architecture, and measurable
-              performance—whether that means reading papers, prototyping ideas, or profiling real
-              implementations until they run smoothly.
-            </p>
-            <p>
-              Scroll down to see the areas I explore most and the projects I've built along the way.
-            </p>
+        <div class="trainer-card">
+          <div class="trainer-card-bar" aria-hidden="true">
+            <span>TRAINER PROFILE</span>
+            <span>ID #2026</span>
+          </div>
+          <div class="about-single">
+            <div class="about-copy">
+              <!-- Replace or expand this bio with your education, experience, and story -->
+              <p class="lead">
+                I'm Parth Vaity, a developer and student who enjoys understanding how things work
+                under the hood and building software from scratch.
+              </p>
+              <p>
+                I like working on problems that reward precision, clean architecture, and measurable
+                performance—whether that means reading papers, prototyping ideas, or profiling real
+                implementations until they run smoothly.
+              </p>
+              <p>
+                Scroll down to see the areas I explore most and the projects I've built along the way.
+              </p>
+            </div>
           </div>
         </div>
       </div>
@@ -90,7 +119,7 @@
     <section id="interests" class="section">
       <div class="container">
         <div class="section-heading">
-          <span class="section-index">02</span>
+          <span class="section-index">NO.02</span>
           <h2>Interests</h2>
         </div>
 
@@ -99,8 +128,11 @@
         </p>
 
         <div class="interests-grid">
-          <article class="interest-card">
-            <span class="interest-index">01</span>
+          <article class="interest-card type-electric">
+            <div class="card-top">
+              <span class="interest-index">TYPE 01</span>
+              <span class="type-pill">Electric &middot; Steel</span>
+            </div>
             <h3>Systems &amp; Performance</h3>
             <p>
               Low-latency engineering, memory-aware data structures, concurrency, and getting the
@@ -114,8 +146,11 @@
             </div>
           </article>
 
-          <article class="interest-card">
-            <span class="interest-index">02</span>
+          <article class="interest-card type-psychic">
+            <div class="card-top">
+              <span class="interest-index">TYPE 02</span>
+              <span class="type-pill">Psychic &middot; Gold</span>
+            </div>
             <h3>Quantitative Finance &amp; ML</h3>
             <p>
               Market microstructure, order-book modeling, statistical forecasting, and portfolio
@@ -128,8 +163,11 @@
             </div>
           </article>
 
-          <article class="interest-card">
-            <span class="interest-index">03</span>
+          <article class="interest-card type-water">
+            <div class="card-top">
+              <span class="interest-index">TYPE 03</span>
+              <span class="type-pill">Water &middot; Signal</span>
+            </div>
             <h3>Networks &amp; Tooling</h3>
             <p>
               Socket programming, routing protocols, event-driven I/O, and practical CLI/analysis
@@ -143,8 +181,11 @@
             </div>
           </article>
 
-          <article class="interest-card">
-            <span class="interest-index">04</span>
+          <article class="interest-card type-grass">
+            <div class="card-top">
+              <span class="interest-index">TYPE 04</span>
+              <span class="type-pill">Grass &middot; Logic</span>
+            </div>
             <h3>Algorithms, Theory &amp; Graphics</h3>
             <p>
               String algorithms, constraint encoding with SAT solvers, coding theory, and
@@ -166,7 +207,7 @@
       <div class="container">
         <div class="section-heading section-heading-row">
           <div class="heading-left">
-            <span class="section-index">03</span>
+            <span class="section-index">NO.03</span>
             <h2>Projects</h2>
           </div>
 
@@ -181,7 +222,7 @@
         <div class="project-grid">
           <article class="project-card" data-category="quant systems">
             <div class="card-top">
-              <span class="card-kicker">Quant &middot; Systems</span>
+              <span class="card-kicker">#001 &middot; Quant / Systems</span>
               <a class="card-link" href="https://github.com/ParthVaity/LOB" target="_blank" rel="noopener noreferrer" aria-label="View Limit Order Book on GitHub">GitHub &nearr;</a>
             </div>
             <h3>Limit Order Book &amp; Microstructure Engine</h3>
@@ -198,7 +239,7 @@
 
           <article class="project-card" data-category="systems">
             <div class="card-top">
-              <span class="card-kicker">Systems &middot; Networking</span>
+              <span class="card-kicker">#002 &middot; Systems / Net</span>
               <a class="card-link" href="https://github.com/ParthVaity/CS378_Socket_Programming" target="_blank" rel="noopener noreferrer" aria-label="View CS378 Socket Programming on GitHub">GitHub &nearr;</a>
             </div>
             <h3>Link-State Routing over Sockets</h3>
@@ -215,7 +256,7 @@
 
           <article class="project-card" data-category="algorithms">
             <div class="card-top">
-              <span class="card-kicker">Algorithms &middot; Logic</span>
+              <span class="card-kicker">#003 &middot; Algo / Logic</span>
               <a class="card-link" href="https://github.com/ParthVaity/Sudoku-Sokoban-Sat-solver" target="_blank" rel="noopener noreferrer" aria-label="View Sudoku and Sokoban SAT Solver on GitHub">GitHub &nearr;</a>
             </div>
             <h3>Sudoku &amp; Sokoban SAT Solver</h3>
@@ -232,7 +273,7 @@
 
           <article class="project-card" data-category="algorithms">
             <div class="card-top">
-              <span class="card-kicker">Algorithms</span>
+              <span class="card-kicker">#004 &middot; Algorithms</span>
               <a class="card-link" href="https://github.com/ParthVaity/String-Algorithms" target="_blank" rel="noopener noreferrer" aria-label="View String Algorithms on GitHub">GitHub &nearr;</a>
             </div>
             <h3>String Algorithms Toolkit</h3>
@@ -249,7 +290,7 @@
 
           <article class="project-card" data-category="systems">
             <div class="card-top">
-              <span class="card-kicker">Systems &middot; Tooling</span>
+              <span class="card-kicker">#005 &middot; Systems / Tool</span>
               <a class="card-link" href="https://github.com/ParthVaity/Log-File-Parser" target="_blank" rel="noopener noreferrer" aria-label="View Log File Parser on GitHub">GitHub &nearr;</a>
             </div>
             <h3>Log File Parser &amp; Visualizer</h3>
@@ -266,7 +307,7 @@
 
           <article class="project-card" data-category="algorithms">
             <div class="card-top">
-              <span class="card-kicker">Theory &middot; Research</span>
+              <span class="card-kicker">#006 &middot; Theory</span>
               <a class="card-link" href="https://github.com/ParthVaity/ECC_project" target="_blank" rel="noopener noreferrer" aria-label="View Error-Correcting Codes Project on GitHub">GitHub &nearr;</a>
             </div>
             <h3>List Decoding &amp; Traitor Tracing</h3>
@@ -283,7 +324,7 @@
 
           <article class="project-card" data-category="systems">
             <div class="card-top">
-              <span class="card-kicker">Systems &middot; Graphics</span>
+              <span class="card-kicker">#007 &middot; Graphics</span>
               <span class="card-badge">Local / Add Link</span>
             </div>
             <h3>CPU &amp; GPU Ray Tracer</h3>
@@ -300,7 +341,7 @@
 
           <article class="project-card" data-category="quant">
             <div class="card-top">
-              <span class="card-kicker">Quant</span>
+              <span class="card-kicker">#008 &middot; Quant</span>
               <span class="card-badge">Local / Add Link</span>
             </div>
             <h3>Predictive Modeling &amp; Portfolio Optimization</h3>
@@ -317,7 +358,7 @@
 
           <article class="project-card" data-category="quant">
             <div class="card-top">
-              <span class="card-kicker">Quant</span>
+              <span class="card-kicker">#009 &middot; Quant</span>
               <span class="card-badge">Local / Add Link</span>
             </div>
             <h3>Market Regime &amp; Alpha Engine</h3>
@@ -339,13 +380,13 @@
     <section id="contact" class="section contact-section">
       <div class="container">
         <div class="section-heading">
-          <span class="section-index">04</span>
+          <span class="section-index">NO.04</span>
           <h2>Contact</h2>
         </div>
 
         <div class="contact-card">
           <div class="contact-copy">
-            <h3>Let's connect</h3>
+            <h3>Let's link up</h3>
             <p>
               Feel free to reach out about collaborations, projects, or opportunities.
               You can email me directly or find me on GitHub.

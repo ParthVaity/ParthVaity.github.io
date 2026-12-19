@@ -7,7 +7,7 @@ Single-page scrollable portfolio built with plain HTML, CSS, and JavaScript for 
 - Sticky navigation bar with smooth scrolling and active tab highlighting for **Home**, **About Me**, **Interests**, **Projects**, and **Contact**.
 - Filterable project showcase populated with projects from GitHub and local workspaces.
 - One-click email copy button in the Contact section.
-- Terminal Dark theme (`#0b0f14` slate canvas, emerald `#34d399` accent, `Inter` + `JetBrains Mono`).
+- Shiny Rayquaza × Pokédex theme (`#09090c` obsidian base, `#f5c542` gold accents, `#f87171` crimson highlights, inline Poké Ball SVG, `Press Start 2P` + `Inter` + `JetBrains Mono`).
 
 ## Preview Locally
 
