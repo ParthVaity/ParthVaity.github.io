@@ -4,7 +4,7 @@ Single-page scrollable portfolio built with plain HTML, CSS, and JavaScript for 
 
 ## Features
 
-- Sticky navigation bar with smooth scrolling and active tab highlighting for **Home**, **About Me**, **Interests**, **Projects**, and **Contact**.
+- Sticky navigation bar with smooth scrolling and active tab highlighting for **Home**, **Projects**, **Experience**, **Interests** (Academic & Non-Academic), and **Contact**.
 - Filterable project showcase populated with projects from GitHub and local workspaces.
 - One-click email copy button in the Contact section.
 - Shiny Rayquaza × Pokédex theme (`#09090c` obsidian base, `#f5c542` gold accents, `#f87171` crimson highlights, inline Poké Ball SVG, `Press Start 2P` + `Inter` + `JetBrains Mono`).
@@ -21,7 +21,7 @@ Then visit `http://localhost:8000`.
 
 ## Customize
 
-Edit the bio, interests, project descriptions, and links (LinkedIn, Resume, and local-only project repos) directly in `index.html`. Adjust colors or typography via CSS custom properties in `:root` inside `styles.css`.
+Edit the experience template cards, academic & non-academic interests, project descriptions, and links (LinkedIn, Resume, and local-only project repos) directly in `index.html`. Adjust colors or typography via CSS custom properties in `:root` inside `styles.css`.
 
 ## Deploy to GitHub Pages
 

@@ -472,51 +472,79 @@ button {
 }
 
 /* =========================================================
-   ABOUT ME — TRAINER PROFILE CARD
+   EXPERIENCE — TRAINER LOG CARDS
    ========================================================= */
 
-.trainer-card {
-  max-width: 780px;
+.experience-list {
+  display: grid;
+  gap: 1.35rem;
+  max-width: 860px;
+}
+
+.experience-card {
   background: var(--bg-card);
   border: 2px solid var(--border-strong);
   border-radius: var(--radius);
   box-shadow: var(--shadow-pixel);
   overflow: hidden;
+  transition: border-color 0.16s ease, transform 0.16s ease;
 }
 
-.trainer-card-bar {
+.experience-card:hover {
+  border-color: var(--accent);
+  transform: translate(-1px, -2px);
+}
+
+.experience-bar {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
-  padding: 0.6rem 1.35rem;
+  gap: 0.5rem;
+  padding: 0.58rem 1.35rem;
   background: var(--bar-bg);
   color: var(--bar-text);
   font-family: var(--font-pixel);
-  font-size: 0.58rem;
+  font-size: 0.55rem;
   letter-spacing: 0.05em;
 }
 
-.about-single {
-  padding: 1.75rem;
+.experience-body {
+  display: grid;
+  gap: 0.85rem;
+  padding: 1.45rem 1.5rem;
 }
 
-.about-copy p {
-  margin: 0 0 1.1rem;
+.experience-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.35rem 1rem;
+}
+
+.experience-header h3 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 1.24rem;
+  letter-spacing: -0.015em;
+}
+
+.experience-org {
+  font-family: var(--font-mono);
+  font-size: 0.84rem;
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.experience-body p {
+  margin: 0;
   color: var(--text-muted);
-}
-
-.about-copy p:last-child {
-  margin-bottom: 0;
-}
-
-.about-copy .lead {
-  font-size: 1.14rem;
-  color: var(--text);
-  line-height: 1.6;
+  font-size: 0.95rem;
 }
 
 /* =========================================================
-   INTERESTS — TYPE BADGE CARDS
+   INTERESTS — ACADEMIC & NON-ACADEMIC
    ========================================================= */
 
 .section-intro {
@@ -526,10 +554,35 @@ button {
   max-width: 620px;
 }
 
+.interests-subgroup + .interests-subgroup {
+  margin-top: 2.75rem;
+}
+
+.subgroup-title {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  margin: 0 0 1.2rem;
+  font-family: var(--font-pixel);
+  font-size: 0.68rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.subgroup-title::before {
+  content: "▸";
+  color: var(--gold);
+}
+
 .interests-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 1.35rem;
+}
+
+.interests-grid-three {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
 }
 
 .interest-card {
@@ -591,7 +644,8 @@ button {
   border-radius: 999px;
 }
 
-.interest-card h3 {
+.interest-card h3,
+.interest-card h4 {
   margin: 0;
   font-family: var(--font-display);
   font-size: 1.2rem;
@@ -862,7 +916,8 @@ button {
    ========================================================= */
 
 @media (max-width: 920px) {
-  .project-grid {
+  .project-grid,
+  .interests-grid-three {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
@@ -904,6 +959,7 @@ button {
   }
 
   .interests-grid,
+  .interests-grid-three,
   .project-grid {
     grid-template-columns: 1fr;
   }
