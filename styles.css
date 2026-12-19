@@ -577,72 +577,50 @@ button {
 }
 
 .interest-card {
-  --type-color: var(--gold);
-  --type-soft: var(--gold-soft);
   display: flex;
   flex-direction: column;
   gap: 0.75rem;
-  padding: 1.5rem;
+  padding: 1.5rem 1.65rem;
   background: var(--bg-card);
   border: 2px solid var(--border);
-  border-top: 4px solid var(--type-color);
+  border-top: 4px solid var(--accent);
   border-radius: var(--radius);
   box-shadow: var(--shadow-pixel);
   transition: border-color 0.16s ease;
 }
 
 .interest-card:hover {
-  border-color: var(--type-color);
+  border-color: var(--accent);
 }
 
-.type-electric {
-  --type-color: var(--accent);
-  --type-soft: var(--accent-soft);
-}
-
-.type-psychic {
-  --type-color: var(--psychic);
-  --type-soft: var(--psychic-soft);
-}
-
-.type-water {
-  --type-color: var(--blue);
-  --type-soft: var(--blue-soft);
-}
-
-.type-grass {
-  --type-color: var(--green);
-  --type-soft: var(--green-soft);
-}
-
-.type-pill {
-  display: inline-flex;
-  align-items: center;
-  align-self: flex-start;
-  padding: 0.18rem 0.55rem;
-  font-family: var(--font-mono);
-  font-size: 0.72rem;
-  font-weight: 600;
-  color: var(--type-color);
-  background: var(--type-soft);
-  border: 1px solid var(--type-color);
-  border-radius: 999px;
-}
-
-.interest-card h3,
-.interest-card h4 {
+.interest-list {
+  list-style: none;
   margin: 0;
-  font-family: var(--font-display);
-  font-size: 1.2rem;
-  line-height: 1.3;
-  letter-spacing: -0.015em;
+  padding: 0;
+  display: grid;
+  gap: 0.9rem;
 }
 
-.interest-card p {
-  margin: 0;
+.interest-list li {
+  position: relative;
+  padding-left: 1.1rem;
   color: var(--text-muted);
   font-size: 0.94rem;
-  flex: 1;
+  line-height: 1.55;
+}
+
+.interest-list li::before {
+  content: "▸";
+  position: absolute;
+  left: 0;
+  top: 0;
+  color: var(--gold);
+  font-size: 0.88em;
+}
+
+.interest-list strong {
+  color: var(--text);
+  font-weight: 600;
 }
 
 .tag-row {
