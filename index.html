@@ -121,19 +121,17 @@
                 </div>
               </div>
 
-              <ul class="card-bullets">
-                <li>Zero-allocation C++20 L3 matching engine with custom slab pools, intrusive FIFO queues, and flat order/price structures.</li>
-                <li>Zero-copy <code>mmap</code> tick replayer and cache-padded lock-free SPSC queue (<code>std::atomic</code>), verified via GoogleTest invariants and 10M+ differentially fuzzed LOBSTER/synthetic events.</li>
-                <li>Profiled p50/p99/p99.99 latency and L1/LLC cache misses using Google Benchmark, Linux <code>perf stat</code>, and ASan/UBSan.</li>
-                <li>Deterministic microstructure analytics (micro-price, OBI, TFI) and queue-aware simulator evaluating TWAP and Almgren&ndash;Chriss execution.</li>
-              </ul>
+              <p class="featured-overview">
+                A zero-allocation C++20 L3 limit order book and matching engine paired with a
+                lock-free tick replayer, microstructure analytics, and a queue-aware execution
+                simulator.
+              </p>
 
               <div class="tag-row">
                 <span class="tag">C++20</span>
                 <span class="tag">Lock-Free SPSC</span>
                 <span class="tag">mmap</span>
                 <span class="tag">perf</span>
-                <span class="tag">GoogleTest</span>
                 <span class="tag">Microstructure</span>
               </div>
             </div>
@@ -165,19 +163,17 @@
                 </div>
               </div>
 
-              <ul class="card-bullets">
-                <li>Ported the single-threaded C++ CPU ray tracer (originally Seasons of Code, WnCC IIT Bombay) to CUDA C++ targeting NVIDIA RTX 4050 (<code>sm_89</code>) with pure FP32 math and <code>--use_fast_math</code>.</li>
-                <li>Replaced <code>shared_ptr</code>, virtual dispatch, and recursion with flat POD structs (<code>Sphere</code>, <code>Material</code> enum switch), iterative bounces, per-thread PCG32 RNG, and binary P6 PPM output.</li>
-                <li>Added a CPU-built flat BVH with iterative GPU slab traversal (<code>int stack[64]</code>, zero register spills) — <strong>8.0&ndash;8.6&times;</strong> faster kernel than GPU linear scan across 485 spheres (100 spp, depth 50).</li>
-                <li>Benchmarked at <code>400&times;225</code> (<code>75.5 s</code> CPU &rarr; <code>0.553 s</code> wall / <code>75.6 ms</code> kernel) and <code>2500&times;1406</code> (<code>2.62 s</code> kernel).</li>
-              </ul>
+              <p class="featured-overview">
+                A C++ ray tracer ported to CUDA C++ with flat POD scene data, iterative ray
+                bounces, per-thread PCG32 RNG, and a flat BVH for real-time-style acceleration on
+                an RTX 4050.
+              </p>
 
               <div class="tag-row">
                 <span class="tag">CUDA C++</span>
                 <span class="tag">BVH</span>
                 <span class="tag">PCG32</span>
                 <span class="tag">FP32</span>
-                <span class="tag">Ada sm_89</span>
                 <span class="tag">Path Tracing</span>
               </div>
             </div>
@@ -207,9 +203,8 @@
                   </div>
                   <h4>Graph-Based Routing System Simulation</h4>
                   <p>
-                    Simulated real-world navigation with single shortest paths, k-nearest neighbors,
-                    and exact/heuristic k-shortest paths under dynamic road closures, traffic, and
-                    approximate routing speed&ndash;accuracy tradeoffs.
+                    Navigation simulator supporting shortest paths, kNN, and k-shortest paths with
+                    dynamic road closures and traffic updates.
                   </p>
                   <div class="tag-row">
                     <span class="tag">Graph Algorithms</span>
@@ -225,9 +220,8 @@
                   </div>
                   <h4>Log File Parser &amp; Visualizer</h4>
                   <p>
-                    Python Flask web app for analyzing large server logs (Prof. Kameshwari Chebrolu).
-                    Automated Bash log-to-CSV preprocessing, NumPy filtering, Matplotlib plots, and
-                    interactive JS sortable tables and date filters.
+                    Flask web app with Bash preprocessing and interactive charts for exploring
+                    large-scale server logs.
                   </p>
                   <div class="tag-row">
                     <span class="tag">Python</span>
@@ -244,9 +238,8 @@
                   </div>
                   <h4>Sudoku &amp; Sokoban SAT Solver</h4>
                   <p>
-                    Encoded Sudoku and Sokoban constraints into propositional logic using Tseitin
-                    transformation (Prof. Krishna S) and built Python solvers backed by the G3 SAT
-                    solver across varied puzzle complexities.
+                    Automated puzzle solver encoding Sudoku and Sokoban rules into propositional
+                    logic for a SAT solver.
                   </p>
                   <div class="tag-row">
                     <span class="tag">Python</span>
@@ -262,9 +255,8 @@
                   </div>
                   <h4>Remote-Controlled Quadcopter</h4>
                   <p>
-                    3D-modeled a quadcopter and custom joystick in Fusion360, designed a custom PCB,
-                    soldered/wired subsystems, and programmed Arduino Nano + ESP Wi-Fi with IMU for
-                    stable, flight-tested control.
+                    Custom 3D-modeled quadcopter and joystick with a custom PCB and Wi-Fi IMU
+                    flight control.
                   </p>
                   <div class="tag-row">
                     <span class="tag">Fusion360</span>
@@ -281,8 +273,8 @@
                   </div>
                   <h4>Link-State Routing over Sockets</h4>
                   <p>
-                    Socket programming lab implementing virtual nodes and an oracle node for
-                    link-state routing using event-driven I/O in Python.
+                    Virtual overlay router and oracle node implementing link-state routing over
+                    Python sockets.
                   </p>
                   <div class="tag-row">
                     <span class="tag">Python</span>
@@ -304,9 +296,8 @@
                   </div>
                   <h4>Summer of Quant</h4>
                   <p>
-                    Studied probability foundations (Expectations, CLT, Markov Chains), financial
-                    markets, Black-Scholes option pricing, time series analysis, derivatives (options,
-                    swaps), and quantitative risk modeling.
+                    Reading project covering probability, Markov chains, Black-Scholes pricing,
+                    time series, and derivatives.
                   </p>
                   <div class="tag-row">
                     <span class="tag">Probability</span>
@@ -323,9 +314,8 @@
                   </div>
                   <h4>Game Theory</h4>
                   <p>
-                    Explored domination, maxmin strategies, stability, mixed-strategy Nash equilibria
-                    (MSNE), Nash's Theorem, social welfare functions, and Arrow's Impossibility
-                    Theorem through classic strategic games.
+                    Study of Nash equilibria, strategic stability, social welfare functions, and
+                    Arrow's Impossibility Theorem.
                   </p>
                   <div class="tag-row">
                     <span class="tag">Game Theory</span>
@@ -341,8 +331,7 @@
                   </div>
                   <h4>List Decoding &amp; Traitor Tracing</h4>
                   <p>
-                    Error-correcting codes study and presentation examining applications of list
-                    decoding to traitor tracing schemes.
+                    Coding theory study exploring how list decoding applies to traitor tracing.
                   </p>
                   <div class="tag-row">
                     <span class="tag">ECC</span>
@@ -364,10 +353,8 @@
                   </div>
                   <h4>Quantitative Market Regime &amp; Alpha Engine</h4>
                   <p>
-                    ADF and Hurst-exponent regime classifier routing assets between strategies;
-                    Engle-Granger cointegration with OLS hedge ratios and Ornstein-Uhlenbeck
-                    half-life for Z-score pairs trading; MACD/RSI with volume-surge filters and
-                    CAPM beta hedging.
+                    Market regime classifier routing assets between cointegration pairs trading,
+                    momentum filters, and CAPM beta hedging.
                   </p>
                   <div class="tag-row">
                     <span class="tag">Cointegration</span>
@@ -384,9 +371,8 @@
                   </div>
                   <h4>Predictive Modeling &amp; Portfolio Optimization</h4>
                   <p>
-                    End-to-end quantitative pipeline with Ridge and Random Forest walk-forward
-                    forecasting, Markowitz and robust convex optimization in CVXPY, and rolling
-                    backtests with transaction costs and turnover diagnostics.
+                    Walk-forward return forecasting paired with convex portfolio optimization and
+                    rolling backtests.
                   </p>
                   <div class="tag-row">
                     <span class="tag">CVXPY</span>
@@ -403,9 +389,8 @@
                   </div>
                   <h4>String Algorithms Toolkit</h4>
                   <p>
-                    Augmented Red-Black Min-Gap tree (CLRS), Prefix Trie + KMP context-aware
-                    autocomplete, LZ77 sliding-window compression, and DEFLATE combining LZ77 with
-                    Huffman Coding.
+                    Collection featuring a Min-Gap Red-Black tree, trie/KMP autocomplete, and
+                    LZ77/DEFLATE compression.
                   </p>
                   <div class="tag-row">
                     <span class="tag">Red-Black Tree</span>
