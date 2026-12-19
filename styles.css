@@ -479,12 +479,11 @@ button {
   border-radius: var(--radius);
   box-shadow: var(--shadow-pixel);
   overflow: hidden;
-  transition: border-color 0.16s ease, transform 0.16s ease;
+  transition: border-color 0.16s ease;
 }
 
 .experience-card:hover {
   border-color: var(--accent);
-  transform: translate(-1px, -2px);
 }
 
 .experience-bar {
@@ -589,12 +588,11 @@ button {
   border-top: 4px solid var(--type-color);
   border-radius: var(--radius);
   box-shadow: var(--shadow-pixel);
-  transition: border-color 0.16s ease, transform 0.16s ease;
+  transition: border-color 0.16s ease;
 }
 
 .interest-card:hover {
   border-color: var(--type-color);
-  transform: translate(-1px, -2px);
 }
 
 .type-electric {
@@ -690,12 +688,11 @@ button {
   border-top: 4px solid var(--accent);
   border-radius: var(--radius);
   box-shadow: var(--shadow-pixel);
-  transition: border-color 0.16s ease, transform 0.16s ease;
+  transition: border-color 0.16s ease;
 }
 
 .featured-card:hover {
   border-color: var(--accent);
-  transform: translate(-1px, -2px);
 }
 
 .featured-body {
@@ -828,13 +825,11 @@ button {
   border: 2px solid var(--border);
   border-radius: var(--radius);
   box-shadow: var(--shadow-pixel);
-  transition: border-color 0.16s ease, transform 0.16s ease, box-shadow 0.16s ease;
+  transition: border-color 0.16s ease;
 }
 
 .project-card:hover {
   border-color: var(--gold);
-  transform: translate(-1px, -2px);
-  box-shadow: 5px 6px 0 var(--shadow-color);
 }
 
 .course-name {
