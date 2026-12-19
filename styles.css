@@ -870,6 +870,15 @@ button {
   box-shadow: 5px 6px 0 var(--shadow-color);
 }
 
+.course-name {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  font-weight: 600;
+  color: var(--accent);
+  letter-spacing: 0.02em;
+  margin-bottom: -0.35rem;
+}
+
 .project-card h4 {
   margin: 0;
   font-family: var(--font-display);
