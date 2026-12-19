@@ -1,0 +1,385 @@
+<!doctype html>
+<html lang="en" data-theme="terminal">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Parth Vaity — Portfolio featuring systems engineering, networking, quantitative research, and algorithms projects.">
+  <title>Parth Vaity — Portfolio</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Newsreader:opsz,wght@6..72,500;6..72,600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#home">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#home" aria-label="Parth Vaity — Home">
+        <span class="brand-mark" aria-hidden="true">&gt;_</span>
+        <span class="brand-name">Parth Vaity</span>
+      </a>
+
+      <nav class="nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a class="nav-link is-active" href="#home" data-section="home" aria-current="true">Home</a></li>
+          <li><a class="nav-link" href="#about" data-section="about">About Me</a></li>
+          <li><a class="nav-link" href="#projects" data-section="projects">Projects</a></li>
+          <li><a class="nav-link" href="#contact" data-section="contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HOME -->
+    <section id="home" class="section hero">
+      <div class="container hero-inner">
+        <p class="eyebrow">Hello, I'm</p>
+        <h1 class="hero-title">Parth Vaity</h1>
+        <p class="hero-subtitle">
+          <!-- Edit this tagline to match your exact focus and goals -->
+          I build fast systems, networked applications, and algorithmic tools across
+          <span class="accent-text">C++</span>, <span class="accent-text">systems programming</span>,
+          and <span class="accent-text">quantitative finance</span>.
+        </p>
+
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#projects">View Projects</a>
+          <a class="btn btn-secondary" href="#contact">Get in Touch</a>
+        </div>
+
+        <ul class="hero-meta" aria-label="Quick highlights">
+          <li><span class="meta-label">Focus</span> Systems &middot; Quant &middot; Algorithms</li>
+          <li><span class="meta-label">GitHub</span> <a href="https://github.com/ParthVaity" target="_blank" rel="noopener noreferrer">@ParthVaity</a></li>
+          <li><span class="meta-label">Location</span> India</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ABOUT ME -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-index">01</span>
+          <h2>About Me</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-copy">
+            <!-- Replace or expand this bio with your education, internships, and interests -->
+            <p class="lead">
+              I'm a developer and student interested in performance-critical software, computer networks,
+              applied mathematics, and building tools from first principles.
+            </p>
+            <p>
+              My work spans low-level C++ projects like a limit order book and ray tracer,
+              link-state routing over sockets, SAT-based puzzle solvers, and Python data-analysis
+              pipelines for financial time series.
+            </p>
+            <p>
+              I enjoy understanding how systems behave under the hood—whether that means optimizing
+              data structures, modeling market microstructure, or formalizing tricky combinatorial problems.
+            </p>
+          </div>
+
+          <div class="skills-panel">
+            <h3 class="panel-title">Areas of Focus</h3>
+            <div class="skill-groups">
+              <div class="skill-group">
+                <h4>Systems &amp; Performance</h4>
+                <div class="tag-row">
+                  <span class="tag">C++</span>
+                  <span class="tag">CMake</span>
+                  <span class="tag">Linux</span>
+                  <span class="tag">Concurrency</span>
+                </div>
+              </div>
+
+              <div class="skill-group">
+                <h4>Networks &amp; Tooling</h4>
+                <div class="tag-row">
+                  <span class="tag">Sockets</span>
+                  <span class="tag">Python</span>
+                  <span class="tag">Bash</span>
+                  <span class="tag">Log Parsing</span>
+                </div>
+              </div>
+
+              <div class="skill-group">
+                <h4>Algorithms &amp; Theory</h4>
+                <div class="tag-row">
+                  <span class="tag">String Algorithms</span>
+                  <span class="tag">SAT Solving</span>
+                  <span class="tag">Coding Theory</span>
+                  <span class="tag">Ray Tracing</span>
+                </div>
+              </div>
+
+              <div class="skill-group">
+                <h4>Quantitative &amp; ML</h4>
+                <div class="tag-row">
+                  <span class="tag">Order Books</span>
+                  <span class="tag">Portfolio Optimization</span>
+                  <span class="tag">Regime Modeling</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-heading section-heading-row">
+          <div class="heading-left">
+            <span class="section-index">02</span>
+            <h2>Projects</h2>
+          </div>
+
+          <div class="filter-bar" role="group" aria-label="Filter projects by category">
+            <button class="filter-btn is-active" type="button" data-filter="all">All</button>
+            <button class="filter-btn" type="button" data-filter="systems">Systems</button>
+            <button class="filter-btn" type="button" data-filter="quant">Quant</button>
+            <button class="filter-btn" type="button" data-filter="algorithms">Algorithms</button>
+          </div>
+        </div>
+
+        <div class="project-grid">
+          <article class="project-card" data-category="quant systems">
+            <div class="card-top">
+              <span class="card-kicker">Quant &middot; Systems</span>
+              <a class="card-link" href="https://github.com/ParthVaity/LOB" target="_blank" rel="noopener noreferrer" aria-label="View Limit Order Book on GitHub">GitHub &nearr;</a>
+            </div>
+            <h3>Limit Order Book &amp; Microstructure Engine</h3>
+            <p>
+              C++20 and CMake limit order book project structured around low-latency matching,
+              microstructure research, and execution modeling.
+            </p>
+            <div class="tag-row">
+              <span class="tag">C++20</span>
+              <span class="tag">CMake</span>
+              <span class="tag">Market Microstructure</span>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="systems">
+            <div class="card-top">
+              <span class="card-kicker">Systems &middot; Networking</span>
+              <a class="card-link" href="https://github.com/ParthVaity/CS378_Socket_Programming" target="_blank" rel="noopener noreferrer" aria-label="View CS378 Socket Programming on GitHub">GitHub &nearr;</a>
+            </div>
+            <h3>Link-State Routing over Sockets</h3>
+            <p>
+              Socket programming implementation of virtual nodes and an oracle node for
+              link-state routing using event-driven I/O.
+            </p>
+            <div class="tag-row">
+              <span class="tag">Python</span>
+              <span class="tag">Sockets</span>
+              <span class="tag">Networking</span>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="algorithms">
+            <div class="card-top">
+              <span class="card-kicker">Algorithms &middot; Logic</span>
+              <a class="card-link" href="https://github.com/ParthVaity/Sudoku-Sokoban-Sat-solver" target="_blank" rel="noopener noreferrer" aria-label="View Sudoku and Sokoban SAT Solver on GitHub">GitHub &nearr;</a>
+            </div>
+            <h3>Sudoku &amp; Sokoban SAT Solver</h3>
+            <p>
+              Logic for Computer Science course project encoding and solving Sudoku and Sokoban
+              puzzles using SAT solvers.
+            </p>
+            <div class="tag-row">
+              <span class="tag">SAT</span>
+              <span class="tag">Logic</span>
+              <span class="tag">Constraint Encoding</span>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="algorithms">
+            <div class="card-top">
+              <span class="card-kicker">Algorithms</span>
+              <a class="card-link" href="https://github.com/ParthVaity/String-Algorithms" target="_blank" rel="noopener noreferrer" aria-label="View String Algorithms on GitHub">GitHub &nearr;</a>
+            </div>
+            <h3>String Algorithms Toolkit</h3>
+            <p>
+              Implementations covering KMP pattern matching, tries, autocomplete, tree encoding,
+              and string compression utilities.
+            </p>
+            <div class="tag-row">
+              <span class="tag">KMP</span>
+              <span class="tag">Trie</span>
+              <span class="tag">Compression</span>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="systems">
+            <div class="card-top">
+              <span class="card-kicker">Systems &middot; Tooling</span>
+              <a class="card-link" href="https://github.com/ParthVaity/Log-File-Parser" target="_blank" rel="noopener noreferrer" aria-label="View Log File Parser on GitHub">GitHub &nearr;</a>
+            </div>
+            <h3>Log File Parser &amp; Visualizer</h3>
+            <p>
+              Python and shell utility for parsing Apache-style logs, classifying event codes
+              and severity levels, and plotting timelines via a web interface.
+            </p>
+            <div class="tag-row">
+              <span class="tag">Python</span>
+              <span class="tag">Shell</span>
+              <span class="tag">Data Visualization</span>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="algorithms">
+            <div class="card-top">
+              <span class="card-kicker">Theory &middot; Research</span>
+              <a class="card-link" href="https://github.com/ParthVaity/ECC_project" target="_blank" rel="noopener noreferrer" aria-label="View Error-Correcting Codes Project on GitHub">GitHub &nearr;</a>
+            </div>
+            <h3>List Decoding &amp; Traitor Tracing</h3>
+            <p>
+              Error-correcting codes study and presentation exploring applications of list
+              decoding to tracing traitors.
+            </p>
+            <div class="tag-row">
+              <span class="tag">ECC</span>
+              <span class="tag">List Decoding</span>
+              <span class="tag">Theory</span>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="systems">
+            <div class="card-top">
+              <span class="card-kicker">Systems &middot; Graphics</span>
+              <span class="card-badge">Local / Add Link</span>
+            </div>
+            <h3>CPU &amp; GPU Ray Tracer</h3>
+            <p>
+              Progressive ray tracer written in C++ covering camera rays, scene geometry,
+              materials, and exploration of GPU/OpenSYCL acceleration.
+            </p>
+            <div class="tag-row">
+              <span class="tag">C++</span>
+              <span class="tag">Ray Tracing</span>
+              <span class="tag">OpenSYCL</span>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="quant">
+            <div class="card-top">
+              <span class="card-kicker">Quant</span>
+              <span class="card-badge">Local / Add Link</span>
+            </div>
+            <h3>Predictive Modeling &amp; Portfolio Optimization</h3>
+            <p>
+              Multi-stage quantitative project focused on return forecasting and portfolio
+              construction workflows.
+            </p>
+            <div class="tag-row">
+              <span class="tag">Quant</span>
+              <span class="tag">Optimization</span>
+              <span class="tag">Forecasting</span>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="quant">
+            <div class="card-top">
+              <span class="card-kicker">Quant</span>
+              <span class="card-badge">Local / Add Link</span>
+            </div>
+            <h3>Market Regime &amp; Alpha Engine</h3>
+            <p>
+              Research workspace investigating quantitative market regime detection and
+              alpha signal generation.
+            </p>
+            <div class="tag-row">
+              <span class="tag">Quant</span>
+              <span class="tag">Regime Detection</span>
+              <span class="tag">Alpha Research</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section contact-section">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-index">03</span>
+          <h2>Contact</h2>
+        </div>
+
+        <div class="contact-card">
+          <div class="contact-copy">
+            <h3>Let's connect</h3>
+            <p>
+              I'm always happy to chat about systems engineering, quant research, interesting
+              side projects, or opportunities. Reach out directly by email or find me on GitHub.
+            </p>
+          </div>
+
+          <div class="contact-actions">
+            <div class="email-row">
+              <a class="email-link" href="mailto:parthvaity1117@gmail.com">parthvaity1117@gmail.com</a>
+              <button class="copy-btn" type="button" id="copy-email" data-email="parthvaity1117@gmail.com">Copy</button>
+            </div>
+
+            <div class="social-links">
+              <a class="btn btn-primary" href="https://github.com/ParthVaity" target="_blank" rel="noopener noreferrer">GitHub</a>
+              <!-- Uncomment and add your links when ready:
+              <a class="btn btn-secondary" href="https://linkedin.com/in/YOUR-HANDLE" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+              <a class="btn btn-secondary" href="assets/resume.pdf" target="_blank" rel="noopener noreferrer">Resume</a>
+              -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year">2026</span> Parth Vaity. Built for GitHub Pages.</p>
+      <a class="back-to-top" href="#home">Back to top &uarr;</a>
+    </div>
+  </footer>
+
+  <!-- Live Theme Preview Switcher (remove once you pick your favorite theme) -->
+  <div class="theme-switcher" role="region" aria-label="Preview portfolio themes">
+    <button class="theme-toggle-btn" type="button" id="theme-toggle" aria-expanded="false" aria-controls="theme-menu">
+      <span class="theme-swatch-dot" aria-hidden="true"></span>
+      <span id="current-theme-label">Terminal</span>
+    </button>
+    <div class="theme-menu" id="theme-menu" hidden>
+      <p class="theme-menu-title">Preview Theme</p>
+      <button type="button" class="theme-option is-active" data-set-theme="terminal" data-label="Terminal">
+        <span class="swatch" style="--sw-bg:#0b0f14;--sw-accent:#34d399;"></span>
+        <span><strong>Terminal Dark</strong><small>Quant &amp; systems</small></span>
+      </button>
+      <button type="button" class="theme-option" data-set-theme="editorial" data-label="Editorial">
+        <span class="swatch" style="--sw-bg:#faf8f5;--sw-accent:#1d4ed8;"></span>
+        <span><strong>Editorial Light</strong><small>Research &amp; serif</small></span>
+      </button>
+      <button type="button" class="theme-option" data-set-theme="tokyo" data-label="Tokyo Night">
+        <span class="swatch" style="--sw-bg:#1a1b26;--sw-accent:#7aa2f7;"></span>
+        <span><strong>Tokyo Night</strong><small>Indigo developer</small></span>
+      </button>
+      <button type="button" class="theme-option" data-set-theme="swiss" data-label="Swiss">
+        <span class="swatch" style="--sw-bg:#ffffff;--sw-accent:#e63946;"></span>
+        <span><strong>Swiss Minimal</strong><small>High-contrast mono</small></span>
+      </button>
+      <button type="button" class="theme-option" data-set-theme="nord" data-label="Nordic">
+        <span class="swatch" style="--sw-bg:#1f252d;--sw-accent:#88c0d0;"></span>
+        <span><strong>Nordic Slate</strong><small>Calm cool dark</small></span>
+      </button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
