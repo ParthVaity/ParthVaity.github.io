@@ -864,6 +864,152 @@ button {
 }
 
 /* =========================================================
+   EDUCATION & ACHIEVEMENTS
+   ========================================================= */
+
+.edu-card {
+  background: var(--bg-card);
+  border: 2px solid var(--border-strong);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-pixel);
+  overflow: hidden;
+  margin-bottom: 2.25rem;
+}
+
+.edu-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  padding: 0.58rem 1.35rem;
+  background: var(--bar-bg);
+  color: var(--bar-text);
+  font-family: var(--font-pixel);
+  font-size: 0.55rem;
+  letter-spacing: 0.05em;
+}
+
+.table-wrap {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.edu-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 560px;
+  font-size: 0.94rem;
+}
+
+.edu-table th,
+.edu-table td {
+  padding: 0.9rem 1.25rem;
+  text-align: left;
+  border-bottom: 1px solid var(--border);
+}
+
+.edu-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.edu-table th {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  color: var(--accent);
+  background: var(--bg-elevated);
+}
+
+.edu-table td:first-child {
+  font-weight: 600;
+  color: var(--text);
+}
+
+.edu-table td {
+  color: var(--text-muted);
+}
+
+.edu-table td:nth-child(4),
+.edu-table td:nth-child(5),
+.edu-table th:nth-child(4),
+.edu-table th:nth-child(5) {
+  font-family: var(--font-mono);
+  white-space: nowrap;
+}
+
+.edu-muted {
+  opacity: 0.6;
+}
+
+.achievements-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+
+.achievement-card {
+  padding: 1.5rem;
+  background: var(--bg-card);
+  border: 2px solid var(--border);
+  border-top: 4px solid var(--accent);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-pixel);
+}
+
+.achievement-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.9rem;
+}
+
+.achievement-list li {
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.9rem;
+  padding-left: 1.1rem;
+  color: var(--text-muted);
+  font-size: 0.92rem;
+  line-height: 1.55;
+}
+
+.achievement-list li::before {
+  content: "▸";
+  position: absolute;
+  left: 0;
+  top: 0;
+  color: var(--gold);
+  font-size: 0.88em;
+}
+
+.achievement-list strong {
+  color: var(--text);
+  font-weight: 600;
+}
+
+.cf-expert {
+  color: var(--blue) !important;
+}
+
+.achievement-year {
+  flex-shrink: 0;
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  font-weight: 600;
+  color: var(--accent);
+  padding: 0.14rem 0.45rem;
+  background: var(--accent-soft);
+  border: 1px solid rgba(245, 197, 66, 0.35);
+  border-radius: 4px;
+}
+
+/* =========================================================
    CONTACT — FORM + DIRECT LINKS
    ========================================================= */
 
@@ -1096,7 +1242,8 @@ button {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
-  .contact-layout {
+  .contact-layout,
+  .achievements-grid {
     grid-template-columns: 1fr;
     gap: 2.25rem;
   }
