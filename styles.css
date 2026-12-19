@@ -471,7 +471,6 @@ button {
 .experience-list {
   display: grid;
   gap: 1.35rem;
-  max-width: 860px;
 }
 
 .experience-card {
