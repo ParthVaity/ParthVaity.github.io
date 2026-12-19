@@ -26,6 +26,7 @@
         <ul class="nav-list">
           <li><a class="nav-link is-active" href="#home" data-section="home" aria-current="true">Home</a></li>
           <li><a class="nav-link" href="#about" data-section="about">About Me</a></li>
+          <li><a class="nav-link" href="#interests" data-section="interests">Interests</a></li>
           <li><a class="nav-link" href="#projects" data-section="projects">Projects</a></li>
           <li><a class="nav-link" href="#contact" data-section="contact">Contact</a></li>
         </ul>
@@ -40,10 +41,9 @@
         <p class="eyebrow">Hello, I'm</p>
         <h1 class="hero-title">Parth Vaity</h1>
         <p class="hero-subtitle">
-          <!-- Edit this tagline to match your exact focus and goals -->
-          I build fast systems, networked applications, and algorithmic tools across
-          <span class="accent-text">C++</span>, <span class="accent-text">systems programming</span>,
-          and <span class="accent-text">quantitative finance</span>.
+          <!-- Edit this tagline to match your background and goals -->
+          I design and build reliable, high-performance software from first principles—turning
+          complex ideas into clean, working code.
         </p>
 
         <div class="hero-actions">
@@ -51,8 +51,7 @@
           <a class="btn btn-secondary" href="#contact">Get in Touch</a>
         </div>
 
-        <ul class="hero-meta" aria-label="Quick highlights">
-          <li><span class="meta-label">Focus</span> Systems &middot; Quant &middot; Algorithms</li>
+        <ul class="hero-meta" aria-label="Quick info">
           <li><span class="meta-label">GitHub</span> <a href="https://github.com/ParthVaity" target="_blank" rel="noopener noreferrer">@ParthVaity</a></li>
           <li><span class="meta-label">Location</span> India</li>
         </ul>
@@ -67,67 +66,97 @@
           <h2>About Me</h2>
         </div>
 
-        <div class="about-grid">
+        <div class="about-single">
           <div class="about-copy">
-            <!-- Replace or expand this bio with your education, internships, and interests -->
+            <!-- Replace or expand this bio with your education, experience, and story -->
             <p class="lead">
-              I'm a developer and student interested in performance-critical software, computer networks,
-              applied mathematics, and building tools from first principles.
+              I'm Parth Vaity, a developer and student who enjoys understanding how things work
+              under the hood and building software from scratch.
             </p>
             <p>
-              My work spans low-level C++ projects like a limit order book and ray tracer,
-              link-state routing over sockets, SAT-based puzzle solvers, and Python data-analysis
-              pipelines for financial time series.
+              I like working on problems that reward precision, clean architecture, and measurable
+              performance—whether that means reading papers, prototyping ideas, or profiling real
+              implementations until they run smoothly.
             </p>
             <p>
-              I enjoy understanding how systems behave under the hood—whether that means optimizing
-              data structures, modeling market microstructure, or formalizing tricky combinatorial problems.
+              Scroll down to see the areas I explore most and the projects I've built along the way.
             </p>
           </div>
+        </div>
+      </div>
+    </section>
 
-          <div class="skills-panel">
-            <h3 class="panel-title">Areas of Focus</h3>
-            <div class="skill-groups">
-              <div class="skill-group">
-                <h4>Systems &amp; Performance</h4>
-                <div class="tag-row">
-                  <span class="tag">C++</span>
-                  <span class="tag">CMake</span>
-                  <span class="tag">Linux</span>
-                  <span class="tag">Concurrency</span>
-                </div>
-              </div>
+    <!-- INTERESTS -->
+    <section id="interests" class="section">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-index">02</span>
+          <h2>Interests</h2>
+        </div>
 
-              <div class="skill-group">
-                <h4>Networks &amp; Tooling</h4>
-                <div class="tag-row">
-                  <span class="tag">Sockets</span>
-                  <span class="tag">Python</span>
-                  <span class="tag">Bash</span>
-                  <span class="tag">Log Parsing</span>
-                </div>
-              </div>
+        <p class="section-intro">
+          The domains, tools, and problem spaces I keep coming back to.
+        </p>
 
-              <div class="skill-group">
-                <h4>Algorithms &amp; Theory</h4>
-                <div class="tag-row">
-                  <span class="tag">String Algorithms</span>
-                  <span class="tag">SAT Solving</span>
-                  <span class="tag">Coding Theory</span>
-                  <span class="tag">Ray Tracing</span>
-                </div>
-              </div>
-
-              <div class="skill-group">
-                <h4>Quantitative &amp; ML</h4>
-                <div class="tag-row">
-                  <span class="tag">Order Books</span>
-                  <span class="tag">Portfolio Optimization</span>
-                  <span class="tag">Regime Modeling</span>
-                </div>
-              </div>
+        <div class="interests-grid">
+          <article class="interest-card">
+            <span class="interest-index">01</span>
+            <h3>Systems &amp; Performance</h3>
+            <p>
+              Low-latency engineering, memory-aware data structures, concurrency, and getting the
+              most out of modern hardware.
+            </p>
+            <div class="tag-row">
+              <span class="tag">C++</span>
+              <span class="tag">CMake</span>
+              <span class="tag">Linux</span>
+              <span class="tag">Concurrency</span>
             </div>
-          </div>
+          </article>
+
+          <article class="interest-card">
+            <span class="interest-index">02</span>
+            <h3>Quantitative Finance &amp; ML</h3>
+            <p>
+              Market microstructure, order-book modeling, statistical forecasting, and portfolio
+              optimization workflows.
+            </p>
+            <div class="tag-row">
+              <span class="tag">Order Books</span>
+              <span class="tag">Portfolio Optimization</span>
+              <span class="tag">Regime Modeling</span>
+            </div>
+          </article>
+
+          <article class="interest-card">
+            <span class="interest-index">03</span>
+            <h3>Networks &amp; Tooling</h3>
+            <p>
+              Socket programming, routing protocols, event-driven I/O, and practical CLI/analysis
+              utilities.
+            </p>
+            <div class="tag-row">
+              <span class="tag">Sockets</span>
+              <span class="tag">Python</span>
+              <span class="tag">Bash</span>
+              <span class="tag">Log Parsing</span>
+            </div>
+          </article>
+
+          <article class="interest-card">
+            <span class="interest-index">04</span>
+            <h3>Algorithms, Theory &amp; Graphics</h3>
+            <p>
+              String algorithms, constraint encoding with SAT solvers, coding theory, and
+              physically based rendering.
+            </p>
+            <div class="tag-row">
+              <span class="tag">String Algorithms</span>
+              <span class="tag">SAT Solving</span>
+              <span class="tag">Coding Theory</span>
+              <span class="tag">Ray Tracing</span>
+            </div>
+          </article>
         </div>
       </div>
     </section>
@@ -137,7 +166,7 @@
       <div class="container">
         <div class="section-heading section-heading-row">
           <div class="heading-left">
-            <span class="section-index">02</span>
+            <span class="section-index">03</span>
             <h2>Projects</h2>
           </div>
 
@@ -310,7 +339,7 @@
     <section id="contact" class="section contact-section">
       <div class="container">
         <div class="section-heading">
-          <span class="section-index">03</span>
+          <span class="section-index">04</span>
           <h2>Contact</h2>
         </div>
 
@@ -318,8 +347,8 @@
           <div class="contact-copy">
             <h3>Let's connect</h3>
             <p>
-              I'm always happy to chat about systems engineering, quant research, interesting
-              side projects, or opportunities. Reach out directly by email or find me on GitHub.
+              Feel free to reach out about collaborations, projects, or opportunities.
+              You can email me directly or find me on GitHub.
             </p>
           </div>
 

@@ -4,7 +4,7 @@ Single-page scrollable portfolio built with plain HTML, CSS, and JavaScript for 
 
 ## Features
 
-- Sticky navigation bar with smooth scrolling and active tab highlighting for **Home**, **About Me**, **Projects**, and **Contact**.
+- Sticky navigation bar with smooth scrolling and active tab highlighting for **Home**, **About Me**, **Interests**, **Projects**, and **Contact**.
 - Filterable project showcase populated with projects from GitHub and local workspaces.
 - One-click email copy button in the Contact section.
 - Built-in live theme preview switcher with 5 themes:
