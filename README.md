@@ -7,12 +7,7 @@ Single-page scrollable portfolio built with plain HTML, CSS, and JavaScript for 
 - Sticky navigation bar with smooth scrolling and active tab highlighting for **Home**, **About Me**, **Interests**, **Projects**, and **Contact**.
 - Filterable project showcase populated with projects from GitHub and local workspaces.
 - One-click email copy button in the Contact section.
-- Built-in live theme preview switcher with 5 themes:
-  1. `terminal` — Terminal Dark (default)
-  2. `editorial` — Editorial Light
-  3. `tokyo` — Tokyo Night
-  4. `swiss` — Swiss Minimal
-  5. `nord` — Nordic Slate
+- Terminal Dark theme (`#0b0f14` slate canvas, emerald `#34d399` accent, `Inter` + `JetBrains Mono`).
 
 ## Preview Locally
 
@@ -26,8 +21,7 @@ Then visit `http://localhost:8000`.
 
 ## Customize
 
-1. **Choose a permanent theme:** Set `<html lang="en" data-theme="...">` in `index.html` to your chosen theme ID (`terminal`, `editorial`, `tokyo`, `swiss`, or `nord`). You can then remove the `.theme-switcher` block from `index.html` (and matching JS/CSS) if you prefer not to show the preview button.
-2. **Edit content:** Update the bio, project descriptions, and links (LinkedIn, Resume, and local-only project repos) directly in `index.html`.
+Edit the bio, interests, project descriptions, and links (LinkedIn, Resume, and local-only project repos) directly in `index.html`. Adjust colors or typography via CSS custom properties in `:root` inside `styles.css`.
 
 ## Deploy to GitHub Pages
 
