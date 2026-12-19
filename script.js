@@ -80,4 +80,27 @@
       }, 1800);
     });
   }
+
+  // Contact form (mailto fallback for static GitHub Pages hosting)
+  const contactForm = document.getElementById("contact-form");
+  const formStatus = document.getElementById("form-status");
+
+  if (contactForm && !contactForm.getAttribute("action")) {
+    contactForm.addEventListener("submit", (event) => {
+      event.preventDefault();
+      const data = new FormData(contactForm);
+      const name = String(data.get("name") || "").trim();
+      const email = String(data.get("email") || "").trim();
+      const message = String(data.get("message") || "").trim();
+
+      const subject = encodeURIComponent(`Portfolio message from ${name || "Visitor"}`);
+      const body = encodeURIComponent(`${message}\n\n— ${name}\n${email}`);
+      window.location.href = `mailto:24b1018@iitb.ac.in?subject=${subject}&body=${body}`;
+
+      if (formStatus) {
+        formStatus.textContent = "Opening your email client…";
+      }
+      contactForm.reset();
+    });
+  }
 })();
